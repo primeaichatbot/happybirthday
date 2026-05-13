@@ -96,9 +96,14 @@
   /* ── Logo ── */
   .logo-wrap {
     position: absolute;
-    top: 18px; left: 22px;
+    top: 16px; left: 18px;
     z-index: 10;
+    background: rgba(255,255,255,0.92);
+    border-radius: 10px;
+    padding: 6px 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
   }
+  .logo-wrap img { display: block; }
   .logo-wrap svg { width: 72px; height: auto; }
 
   /* ── Bunting ── */
@@ -141,13 +146,33 @@
     to   { opacity:1; transform: translateY(0); }
   }
 
+  /* ── Client name line ── */
+  .client-name-wrap {
+    text-align: center;
+    margin-top: 12px;
+    animation: fadeDown .7s .22s ease both;
+  }
+  .client-name-line {
+    display: inline-block;
+    min-width: 220px;
+    border-bottom: 2px solid #5a1a2a;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #5a1a2a;
+    letter-spacing: 1px;
+    line-height: 1.4;
+    padding: 0 8px 4px;
+    opacity: .55;
+  }
+
   /* ── Subtitle ── */
   .subtitle {
     font-size: 15.5px;
     color: #555;
     text-align: center;
     line-height: 1.6;
-    margin-top: 14px;
+    margin-top: 10px;
     font-weight: 400;
     letter-spacing: .2px;
     animation: fadeUp .7s .3s ease both;
@@ -360,6 +385,11 @@
     <div class="hb-wrap">
       <span class="hb-happy">Happy</span>
       <span class="hb-birthday">Birthday</span>
+    </div>
+
+    <!-- Client name -->
+    <div class="client-name-wrap">
+      <span class="client-name-line">Client Name</span>
     </div>
 
     <!-- Subtitle -->
